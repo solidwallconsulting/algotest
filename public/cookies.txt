@@ -1,0 +1,12 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+labo-svr.com	TRUE	/	FALSE	1999999999	_landing_page	%2F
+fr.labo-svr.com	TRUE	/	FALSE	1999999999	_secure_session_id	7153c5280b4d91e8dabab4e504b207ab
+labo-svr.com	TRUE	/	FALSE	1999999999	_y	5f06817c-a947-4df1-8b61-e474b4ebf2a0
+labo-svr.com	TRUE	/	FALSE	1999999999	_s	a197f239-1212-45b2-b0bc-6ef4e563206d
+labo-svr.com	TRUE	/	FALSE	1999999999	_shopify_y	5f06817c-a947-4df1-8b61-e474b4ebf2a0
+labo-svr.com	TRUE	/	FALSE	1999999999	_shopify_s	a197f239-1212-45b2-b0bc-6ef4e563206d
+fr.labo-svr.com	TRUE	/	FALSE	1999999999	localization	FR
+fr.labo-svr.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+fr.labo-svr.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+
